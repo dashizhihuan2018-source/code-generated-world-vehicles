@@ -1,0 +1,1126 @@
+[
+  {
+    "number": "CL0001",
+    "id": "vehicles-proc-hz-sculling-awning",
+    "name": "马家湾摇橹篷船",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0002",
+    "id": "vehicles-proc-hz-pavilion-barge",
+    "name": "西湖游赏画舫",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0003",
+    "id": "vehicles-proc-hz-electric-runabout",
+    "name": "北里湖四座自开电船",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0004",
+    "id": "vehicles-proc-hz-canal-ferry",
+    "name": "运河通勤水上巴士",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0005",
+    "id": "vehicles-proc-hz-festival-dragon",
+    "name": "五常端午龙舟",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0006",
+    "id": "vehicles-proc-hz-racing-single",
+    "name": "富阳单人双桨赛艇",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0007",
+    "id": "vehicles-proc-hz-lingyin-bus",
+    "name": "灵隐低地板接驳公交",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0008",
+    "id": "vehicles-proc-hz-red-sharebike",
+    "name": "杭州电子锁小红车",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0009",
+    "id": "vehicles-proc-hz-parcel-trike",
+    "name": "街巷快递电动三轮",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0010",
+    "id": "vehicles-proc-hz-xianghu-roadtrain",
+    "name": "湘湖敞侧环湖电瓶车",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/vehicles",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0011",
+    "id": "vehicles-hq-mustang-mach1",
+    "name": "福特 Mustang Mach 1",
+    "author": "BaldGuyMartin",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/ford-mustang-mach-1-fd8d342bb5ad45a999c5908fa0311b58",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0012",
+    "id": "vehicles-hq-aec-regent",
+    "name": "AEC Regent III 伦敦双层巴士",
+    "author": "Rene Koh",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/aec-regent-iii-b5748f1728cd48d09b7eed65cfbca4da",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0013",
+    "id": "vehicles-hq-defender-110",
+    "name": "路虎卫士 110 越野车",
+    "author": "meeww",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/land-rover-defender-110-5773ec04488b46148816b5f7a9f3f44f",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0014",
+    "id": "vehicles-hq-fiat-nuova",
+    "name": "菲亚特 Nuova 500 F",
+    "author": "freeReef",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/fiat-nuova-500f-0d1548037b7641f2b8fb32da8556018e",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0015",
+    "id": "vehicles-hq-mercedes-170s",
+    "name": "梅赛德斯-奔驰 170 S 敞篷车",
+    "author": "javadbayat",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/mercedes-benz-170s-free-model-0e105d035e4f47f2b42ca6a430b9960a",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0016",
+    "id": "vehicles-hq-toyota-ae86",
+    "name": "丰田 Sprinter Trueno AE86",
+    "author": "Martin Trafas",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/toyota-ae86-sprinter-trueno-zenki-a5737bf3cc9b4179a6e5ebe173ff70d9",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0017",
+    "id": "vehicles-hq-volvo-pv36",
+    "name": "沃尔沃 PV36 Carioca",
+    "author": "Libau Media",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/volvo-pv36-carioca-1936-774a87886269421ba8e52f0419c3bd4e",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0018",
+    "id": "vehicles-hq-zis-sport",
+    "name": "ZIS-101A Sport 古典跑车",
+    "author": "Comrade1280",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/zis-101a-sport-1938-a361c0f7b7e041fc8f3437a5cbec681a",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0019",
+    "id": "vehicles-hq-datsun-240z",
+    "name": "达特桑 240Z 双座竞赛车",
+    "author": "Mikhail_Zelenov",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/nissan-datsun-240z-25200998b5e64c278aa45606fc978eaf",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0020",
+    "id": "vehicles-hq-isuzu-fargo",
+    "name": "五十铃 Fargo 厢式客车",
+    "author": "N01516",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/isuzu-fargo-80-time-travel-4aa50e3ad47b4fdb84ee8f9e1e00c8cc",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0021",
+    "id": "vehicles-hq-honda-e",
+    "name": "本田 Honda e 电动掀背车",
+    "author": "Alex Murias",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/free-honda-e-detailed-interior-2021-814cf3f8cfd64594b1c4f96e873c3cef",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0022",
+    "id": "vehicles-hq-ford-model-b",
+    "name": "福特 Model B 1932 货运皮卡",
+    "author": "Voronin_37",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/ford-model-b-pickup-1932-e3ecbcbb25fa42e482d4f4bdf37ccaff",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0023",
+    "id": "vehicles-hq-alfa-spider",
+    "name": "阿尔法·罗密欧 Spider 1970",
+    "author": "Nommoc",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/alfa-romeo-spider-c7d2ea0a66094d1aa68c2715722a090b",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0024",
+    "id": "vehicles-hq-v8-hot-rod",
+    "name": "外露 V8 改装皮卡",
+    "author": "Fredrik Johansen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/hot-rod-pickup-7b882dc2d7ed407689f8e851d5f8250f",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0025",
+    "id": "vehicles-hq-shelby-cobra-427",
+    "name": "谢尔比 Cobra 427 敞篷跑车",
+    "author": "dixmp",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/shelby-cobra-427-452789440b5e46c682cb827eaed538d2",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0026",
+    "id": "vehicles-hq-lotus-elise",
+    "name": "路特斯 Elise 敞篷跑车",
+    "author": "Stéphane Agullo",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/3k-followers-d244c2298cc74fdb9a5bef4ebb661b5c",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0027",
+    "id": "vehicles-proc-cafe-twin",
+    "name": "双缸公路摩托",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0028",
+    "id": "vehicles-proc-box-carrier",
+    "name": "前箱载货自行车",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0029",
+    "id": "vehicles-proc-tadpole-tourer",
+    "name": "卧式三轮旅行车",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0030",
+    "id": "vehicles-proc-step-scooter",
+    "name": "低踏板电动踏板车",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0031",
+    "id": "vehicles-proc-boat-tail",
+    "name": "船尾双座敞篷车",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0032",
+    "id": "vehicles-proc-birch-caravan",
+    "name": "桦木旅行拖车",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0033",
+    "id": "vehicles-proc-orchard-tractor",
+    "name": "窄行果园拖拉机",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0034",
+    "id": "vehicles-proc-counterbalance-forklift",
+    "name": "平衡重叉车",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0035",
+    "id": "vehicles-proc-single-drum-roller",
+    "name": "单钢轮路面压实机",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/822a4f3bbe1675edd6d2c13f97a7875f06303a17/source-vehicles-d5d7f7423111516cba9f.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "CL0036",
+    "id": "vehicles-v4-bmx-freestyle",
+    "name": "自由式 BMX 小轮车",
+    "author": "Erdem Dağdelen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/bmx-bike-fe10f12853044affbdc9e835eabc2c81",
+    "origin": "derived"
+  },
+  {
+    "number": "CL0037",
+    "id": "vehicles-v4-compact-loader",
+    "name": "铰接轮式装载机",
+    "author": "jstratandersen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/jcb-409-wheel-loader-dd5781133cc54242a9a7a4ba16329c5a",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0038",
+    "id": "vehicles-v4-dory",
+    "name": "平底外张舷木艇",
+    "author": "Center for American Marine Art",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/grand-banks-dory-c6468d98a719470a98d5bbed77b2acb8",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0039",
+    "id": "vehicles-v4-goggo-scooter",
+    "name": "Goggo 风挡踏板车",
+    "author": "Denis.Vorobyov",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/moto-scooter-roller-goggo-1954-8f471629f95a42f1b4db50f06e2903c0",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0040",
+    "id": "vehicles-v4-fiat-850",
+    "name": "菲亚特 850 Spider 敞篷车",
+    "author": "Lucas Soler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/fiat-850-spider-8ea03b3cbb9f439ea82a68ddbeb5f6ae",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0041",
+    "id": "vehicles-v4-austin-mini",
+    "name": "奥斯汀 Mini 经典小车",
+    "author": "MMC Works",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/austin-mini-mini-cooper-1968-34651008e7074c03ab3aa7e1795dbd00",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0042",
+    "id": "vehicles-v4-folding-commuter",
+    "name": "折叠通勤自行车",
+    "author": "bkarc",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/folding-bike-427e654688434a66b49b9339cc3334c9",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0043",
+    "id": "vehicles-v4-heritage-tram",
+    "name": "历史有轨电车",
+    "author": "Igor Medvedev",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/free-soviet-tram-x-series-dd4aeab12b4b4c3891156d7662b79cc2",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0044",
+    "id": "vehicles-v4-manual-wheelchair",
+    "name": "手动大轮轮椅",
+    "author": "neverfollow81",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/wheelchair-30-6af0d66a358f45469537e236348dd3d8",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0045",
+    "id": "vehicles-v4-open-canoe",
+    "name": "Saranac 开放式独木舟",
+    "author": "gozdemrl",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/saranac-146-red-oldtown-canoe-45bd80f76b294b4985b76f055b7f8d72",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0046",
+    "id": "vehicles-v4-piaggio-bravo",
+    "name": "比亚乔 Bravo 轻便摩托",
+    "author": "Fredrik Johansen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/moped-vespa-piaggio-bravo-bb7549d851784b238b917ade58dad1c5",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0047",
+    "id": "vehicles-v4-rail-freight",
+    "name": "铁路货运车厢",
+    "author": "Вячеслав",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/freight-train-car-ca2084ce43a64a809be5ba0a0ec6cfa8",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0048",
+    "id": "vehicles-v4-triban-road",
+    "name": "Triban 公路车",
+    "author": "Tomaso",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/btwin-triban-100-road-bike-1443433035054564801ca9098c7e6e9f",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0049",
+    "id": "vehicles-v4-windsurfer",
+    "name": "三角帆板",
+    "author": "UCAM University",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/windsurf-ucam-e497cf90e3124de9a9f7524d04d2861e",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0050",
+    "id": "vehicles-v4-intercity-hst",
+    "name": "城际柴油动车动力车",
+    "author": "timblewee",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/train-first-great-western-class-43-hst-982bf8e054834f08bc6ff4be243a57e5",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0051",
+    "id": "vehicles-v4-honda-cb400",
+    "name": "本田 CB400 街车",
+    "author": "mickeleanjelo",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/honda-cb400-f209de0f9c7b490da5e4089241f4705c",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0052",
+    "id": "vehicles-v4-tesla-model3",
+    "name": "特斯拉 Model 3 轿车",
+    "author": "Ameer Studio",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/tesla-2018-model-3-5ef9b845aaf44203b6d04e2c677e444f",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0053",
+    "id": "vehicles-v4-beetle",
+    "name": "大众甲壳虫风冷小车",
+    "author": "aleksey.matveenko",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/1963-volkswagen-beetle-f03e5ba5e81b4562958645fe27565f3a",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0054",
+    "id": "vehicles-v4-boat-trailer",
+    "name": "船艇运输拖架",
+    "author": "BoatUS Foundation",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/boat-trailer-594ef36c27924dcaa677781c756fbc7c",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0055",
+    "id": "vehicles-v4-camaro",
+    "name": "雪佛兰 Camaro 美式轿跑",
+    "author": "everhard",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/1970-chevrolet-camaro-pro-touring-dfad2dbf7db0401bb4cad60f657ff765",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0056",
+    "id": "vehicles-v4-coffee-cart",
+    "name": "移动咖啡服务车",
+    "author": "Outlier Spa",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/coffee-cart-1a97f872c1ac4a83a0132cd749d0b2a8",
+    "sources": [
+      "https://hznews.hangzhou.com.cn/chengshi/content/2024-08/16/content_8774305_0.htm",
+      "https://hznews.hangzhou.com.cn/jingji/content/2022-04/27/content_8239598_0.htm"
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "CL0057",
+    "id": "vehicles-v4-ducati-monster",
+    "name": "杜卡迪 Monster 街车",
+    "author": "Charly Hayoz",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/ducati-monster-8c5f5943533e47b8af90873f6c6c8563",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0058",
+    "id": "vehicles-v4-wheelbarrow",
+    "name": "独轮园艺推车",
+    "author": "Alex",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/wheelbarrow-c0dcebcb0d4b47bd98df534334f4caf6",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0059",
+    "id": "vehicles-v4-wire-cart",
+    "name": "网篮购物推车",
+    "author": "estella-metalmanufacturers",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/wire-shopping-trolley-6b1a9c5754354c0da0ede4067b17d742",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0060",
+    "id": "vehicles-v4-crepe-cart",
+    "name": "带顶棚移动餐车",
+    "author": "billionlioe",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/gerobak-lumpia-bca4551289cb456dbf2de4ed91e4acfc",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0061",
+    "id": "vehicles-v4-fourareen",
+    "name": "四桨开敞渔舟",
+    "author": "Scottish Maritime Museum",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://sketchfab.com/3d-models/venus-a-shetland-fourareen-ce4d6915e1d041459e08f2d8da521e86",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0062",
+    "id": "vehicles-v4-id-r",
+    "name": "大众 I.D. R 电动爬山赛车",
+    "author": "tulex_art",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/volkswagen-idr-with-interior-109ed75bc4df4400a308cbff7cc70f6d",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0063",
+    "id": "vehicles-v4-niva",
+    "name": "拉达尼瓦短轴越野车",
+    "author": "marcteuber",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/lada-niva-1600-2121-f6f344ba44464afcaecd6e73ac59f50b",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0064",
+    "id": "vehicles-v4-trolleytruck",
+    "name": "双架线城市养护车",
+    "author": "Alexander Malygin",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/trolleytruck-ktg-1-6112973e801c44e78b95d2f1470654b4",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0065",
+    "id": "vehicles-v4-class-a3",
+    "name": "A3 型快车蒸汽机车",
+    "author": "timblewee",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/train-class-a3-flying-scotsman-de506bc7c0fb4a93a25203932a5e080e",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0066",
+    "id": "vehicles-v4-class08",
+    "name": "08 型连杆式调车机车",
+    "author": "timblewee",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/train-br-class-08-shunter-swallow-livery-a9dfe904aee048e196c5caae1d6b2b85",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0067",
+    "id": "vehicles-v4-class56",
+    "name": "56 型重载货运柴油机车",
+    "author": "timblewee",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/train-class-56-british-railfreight-livery-3518d94a2bad4f61a479639ecac30496",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0068",
+    "id": "vehicles-v4-fishing-launch",
+    "name": "带舱近岸渔艇",
+    "author": "gozdemrl",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/fishing-boat-c28524cae8f247b4a98c05fece40f276",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0069",
+    "id": "vehicles-v4-skiff-49er",
+    "name": "49er 双人帆艇",
+    "author": "Aksana3D",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/49er-84569507821345e38c246b38a7a376da",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0070",
+    "id": "vehicles-v4-tandem-roller",
+    "name": "双钢轮压路机",
+    "author": "Lassi Kaukonen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/road-roller-arp-35-6a9b1acd83dd4463a2e839ba28ae1ded",
+    "sources": [
+      "https://www.hzzx.gov.cn/cshz/content/2024-06/04/content_8739354.htm"
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "CL0071",
+    "id": "vehicles-v4-ramona",
+    "name": "拉莫娜双层蒸汽客船",
+    "author": "Lucas Soler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/ramona-steam-boat-040005360e65424eb8095e3ca400ed83",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0072",
+    "id": "vehicles-v4-hxd2-electric",
+    "name": "和谐 2 双节电力机车",
+    "author": "chinarailstory",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/hxd2-electric-locomotive-2-97847f39791e4292a4cbd837d9fbf6ba",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0073",
+    "id": "vehicles-v4-grand-banks",
+    "name": "飞桥式巡航游艇",
+    "author": "BoatUS Foundation",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/2002-grand-banks-14564c5ec6ee4f11a3ea8e213b981cb1",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0074",
+    "id": "vehicles-v4-work-towboat",
+    "name": "小型拖带作业艇",
+    "author": "BoatUS Foundation",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/tow-boat-86939cf48b914951aa3c6ed2bc8bb446",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0075",
+    "id": "vehicles-v4-new-haven",
+    "name": "纽黑文平底工作帆艇",
+    "author": "Center for American Marine Art",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/new-haven-sharpie-875ccc93fef441aea3b878eab8f6e92f",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0076",
+    "id": "vehicles-v4-mary-chalmers",
+    "name": "玛丽·查默斯传统船艇",
+    "author": "Scottish Maritime Museum",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://sketchfab.com/3d-models/mary-chalmers-7a7fd136ff5c470784b908960601b3b9",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0077",
+    "id": "vehicles-v4-cyclekart",
+    "name": "单座复古场地赛车",
+    "author": "Mike_hbrt",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/vintage-kart-cyclekart-962316b91e914fc1808f6fb574b46ba5",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0078",
+    "id": "vehicles-v4-outrigger-canoe",
+    "name": "远航支架舟",
+    "author": "Hialda Alpizar",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/polynesian-voyaging-canoe-84ec29cfd2e642e6b223456f5d23ad4f",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0079",
+    "id": "vehicles-v4-skid-steer",
+    "name": "滑移转向装载机",
+    "author": "3DBuilder",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/caterpillar-skid-steer-loader-859a64d242314ec3af5bfb449bdfa673",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0080",
+    "id": "vehicles-v4-volvo-pv654",
+    "name": "沃尔沃 PV654 老式轿车",
+    "author": "Libau Media",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/volvo-pv654-sedan-free-v2-65f8f21ef0824e62b9fe36d17ebd8b99",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0081",
+    "id": "vehicles-v4-yamaha-wakeboat",
+    "name": "雅马哈尾波运动艇",
+    "author": "BoatUS Foundation",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/2008-212x-yamaha-wakeboard-boat-df598113531f4c74ac48c6e0a530b6c0",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0082",
+    "id": "vehicles-v4-nissan-micra",
+    "name": "日产 Micra 小型车",
+    "author": "Nissan France",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/nissan-micra-66aa00a8fd2c44498d1541c399df3673",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0083",
+    "id": "vehicles-v4-airflow",
+    "name": "流线型三十年代轿车",
+    "author": "Libau Media",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/chrysler-airflow-inspired-1930s-sedan-570e5f9d0c9749f8833685c7d7cfc881",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0084",
+    "id": "vehicles-v4-silver-arrow",
+    "name": "银箭式流线古典轿车",
+    "author": "Libau Media",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/1933-pierce-arrow-silver-arrow-look-alike-v2-152dbf047cc24ec0979639fe91a9ad9f",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0085",
+    "id": "vehicles-v4-rural-mail",
+    "name": "木辐轮乡村投递邮车",
+    "author": "Aldemona",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/rural-free-delivery-wagon-73c59f9eded94cdea8cc1237ecde53c8",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0086",
+    "id": "vehicles-v4-stagecoach",
+    "name": "弹簧悬置驿站马车",
+    "author": "Tuuttipingu",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/stagecoach-84020334d1d047b8b77152108844e786",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0087",
+    "id": "vehicles-v4-grader",
+    "name": "铰接式长轴距平地机",
+    "author": "Lassi Kaukonen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/road-grader-25f139ab7cd546149c146a9141524fd7",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0088",
+    "id": "vehicles-v4-benz-ssk",
+    "name": "梅赛德斯 SSK 长鼻跑车",
+    "author": "freeReef",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/mercedes-benz-ssk-fca380aca89b4c1885caaa3a66a1afaa",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0089",
+    "id": "vehicles-v4-yamaha-xs1",
+    "name": "雅马哈 XS1 双缸摩托",
+    "author": "freeReef",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/yamaha-sports650-xs1-1970-a72bb4dc5bd2484d88b3a7fdaeaaa8c8",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0090",
+    "id": "vehicles-v4-vespa",
+    "name": "Vespa 压制钢壳踏板车",
+    "author": "Stéphane Agullo",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/vespa-bf3699774a564ecb9671146281859b41",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0091",
+    "id": "vehicles-v4-triumph-tr4",
+    "name": "凯旋 TR4 双座跑车",
+    "author": "freeReef",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/triumph-tr4-0e249864d1df49818ef2c03c336a934c",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0092",
+    "id": "vehicles-v4-pontoon",
+    "name": "双浮筒休闲平台船",
+    "author": "BoatUS Foundation",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/pontoon-dccff5eccf6943f8b14cd269710ae6ff",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0093",
+    "id": "vehicles-v4-medical-gurney",
+    "name": "可调式医疗转运推床",
+    "author": "meeww",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/gourney-hospital-bed-aecf349e49864d8492cf320e5b8d063c",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0094",
+    "id": "vehicles-v4-road-king",
+    "name": "哈雷 Road King 大型巡航摩托",
+    "author": "Comrade1280",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/harley-davidson-police-79dc00298bf449d7bcfdf6eb32bd15ac",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0095",
+    "id": "vehicles-v4-hongqi-h9",
+    "name": "红旗 H9 长轴轿车",
+    "author": "Davidson",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/hongqi-h9-bbcbdc697a614c25a5b02ce2a4b2c6ca",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0096",
+    "id": "vehicles-v4-afterburner",
+    "name": "双肩前叉全避震速降车",
+    "author": "Matt Nugent",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/afterburner-downhill-mountainbike-e3cd36c670cd4d19ab630a8468906667",
+    "origin": "derived"
+  },
+  {
+    "number": "CL0097",
+    "id": "vehicles-v4-jcb-backhoe",
+    "name": "JCB 3CX 两头忙挖掘装载机",
+    "author": "Kyle Burton",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/jcb-backhoe-loader-3cx-tractor-5b2d02e1c1c14deba0f9c8d75fff54b6",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0098",
+    "id": "vehicles-v4-panigale",
+    "name": "杜卡迪 Panigale V4 运动摩托",
+    "author": "ROY",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/ducati-panigale-v4-47f87e3d70f644289e34cbff91255d0c",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0099",
+    "id": "vehicles-v4-racing-bicycle",
+    "name": "窄胎竞赛公路自行车",
+    "author": "Francesco Coldesina",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/racing-bicycle-223901fe94de4d55b6324e7d7e273469",
+    "sources": [
+      "https://travel.hangzhou.com.cn/lyzx/content/2026-05/09/content_9219135.html"
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "CL0100",
+    "id": "vehicles-v4-roadster-bicycle",
+    "name": "链罩钢架旅行自行车",
+    "author": "patrakeevasveta",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/old-red-bicycle-577376dfd2f142359dbac143a49a2489",
+    "sources": [
+      "https://zjnews.zjol.com.cn/zjnews/zjxw/202211/t20221104_25006133.shtml?v=1.0"
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "CL0101",
+    "id": "vehicles-v4-plank-skiff",
+    "name": "搭板敞舱小划艇",
+    "author": "Javaad",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/wooden-boat-pbr-game-ready-863f20dcd6324b799b69e6a583909a6b",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0102",
+    "id": "vehicles-v4-victorian-rowboat",
+    "name": "双桨窄舷木艇",
+    "author": "Ashley Aslett",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/victorian-row-boat-3e9093b6f0ce474da4d8cfea7e01f420",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0103",
+    "id": "vehicles-v4-resiina",
+    "name": "芬兰铁路泵杆巡道车",
+    "author": "Traffic Museums Association / Trafiikki-museot",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/high-resiina-handcar-98e4e35e21444a32a3e63008cc975ac7",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0104",
+    "id": "vehicles-v4-toyota-lift",
+    "name": "丰田式配重叉车",
+    "author": "FFeller",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/forklift-f550f917394449578f5930a46512f169",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0105",
+    "id": "vehicles-v4-porters-cart",
+    "name": "两轮高背搬运车",
+    "author": "HippoStance",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/hand-truck-f539455450ca40df8843a602aafbda91",
+    "origin": "collected"
+  },
+  {
+    "number": "CL0106",
+    "id": "vehicles-v4-city-ebike",
+    "name": "低跨中置电助力通勤车",
+    "author": "rummsfeld",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/city-e-bike-6b9ae74cda4d4724b35877dc26c9d884",
+    "origin": "derived"
+  },
+  {
+    "number": "CL0107",
+    "id": "vehicles-v4-dual-source-trolleybus",
+    "name": "双杆双源无轨通勤电车",
+    "author": "own.guest",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/generic-town-bus-14fe03d792914d51b6c6250b393c44fd",
+    "origin": "derived"
+  },
+  {
+    "number": "CL0108",
+    "id": "vehicles-proc-hz-airport-metro-car",
+    "name": "机场快线双层行李架中间客车",
+    "author": "Code Generated World contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.hzzx.gov.cn/cshz/content/2022-09/23/content_8360268.htm",
+    "sources": [
+      "https://www.hzzx.gov.cn/cshz/content/2022-09/23/content_8360268.htm",
+      "https://m.thepaper.cn/baijiahao_15459371?clientprefetch=1&sdkver=e06426d6",
+      "https://zjnews.zjol.com.cn/yc/qmt/202209/t20220919_24820705.shtml"
+    ],
+    "origin": "generated"
+  },
+  {
+    "number": "CL0109",
+    "id": "vehicles-proc-hz-neighbourhood-stroller",
+    "name": "社区折叠手推童车",
+    "author": "Code Generated World contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://hznews.hangzhou.com.cn/chengshi/content/2023-06/21/content_8561788.htm",
+    "sources": [
+      "https://hznews.hangzhou.com.cn/chengshi/content/2023-06/21/content_8561788.htm"
+    ],
+    "origin": "generated"
+  },
+  {
+    "number": "CL0110",
+    "id": "vehicles-proc-hz-metro-parcel-cage",
+    "name": "地铁快件转运笼车",
+    "author": "Code Generated World contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://hznews.hangzhou.com.cn/chengshi/content/2025-04/12/content_8972059.htm",
+    "sources": [
+      "https://hznews.hangzhou.com.cn/chengshi/content/2025-04/12/content_8972059.htm"
+    ],
+    "origin": "generated"
+  }
+]
